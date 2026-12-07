@@ -1,4 +1,4 @@
-<img width="897" height="668" alt="Screenshot 2026-12-07 105930" src="https://github.com/user-attachments/assets/0e1c00a1-2cab-4f58-a135-d5b916e9bb79" /># EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
+No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
 ## DATE:
 
 ## AIM: 
